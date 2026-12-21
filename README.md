@@ -1,5 +1,30 @@
 # COMP450 Artificial Intelligence — Short-Term Traffic Density Prediction & Road Investment Prioritization in Istanbul
 
+## Two-Stage Architecture & Visual Highlights
+
+```mermaid
+flowchart LR
+    IBB["36-Month İBB Hourly Traffic (210,432 Rows)"] --> ETL["Leakage-Free ETL + Outage Masking (93.97% Valid)"]
+    ERA5["Open-Meteo ERA5 Weather (0 Missing)"] --> ETL
+    CAL["9-Regime Turkish Bayram & MEB Calendar"] --> ETL
+    ETL --> S1["Stage 1: Direct 1h / 24h Forecasting (GBDT, LSTM/GRU + TreeSHAP)"]
+    S1 --> S2["Stage 2: 2026 KGM Road Prioritization Index (11/11 Istanbul Projects)"]
+```
+
+<table>
+  <tr>
+    <td align="center"><img src="report/figures/fig04_corridor_map_istanbul.png" alt="Istanbul Corridors Map" /><br/><b>Core Istanbul Highway Corridors &amp; Sensor Coverage</b></td>
+    <td align="center"><img src="report/figures/fig08_acf_autocorrelation_168h.png" alt="168h Autocorrelation" /><br/><b>168h Weekly Lag Beats 24h Lag Across All Corridors</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="report/figures/fig10_holiday_bayram_school_comparison.png" alt="Turkish Bayram & School Regimes" /><br/><b>9-Regime Turkish Calendar Impact (-34% Bayram Volume)</b></td>
+    <td align="center"><img src="report/figures/fig16_kgm_engineering_and_istanbul_bridge.png" alt="KGM 2026 Istanbul Highway Bridge" /><br/><b>2026 KGM Engineering Audit &amp; 11/11 Istanbul Corridor Mapping</b></td>
+  </tr>
+</table>
+
+---
+
+
 **Course:** COMP450 — Artificial Intelligence  
 **Team Members:** Kerem Ataç (`042201043`), Muhammed Alperen Özdemir (`042506004`)  
 **Current Milestone:** Term Project — Iteration #2 (Submitted December 4, 2026) → Aligned for Iteration #3 Modeling
