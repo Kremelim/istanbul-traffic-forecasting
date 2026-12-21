@@ -1,0 +1,69 @@
+{
+  "raw_rows": 530,
+  "excluded_trt_communication_e11_rows": 6,
+  "excluded_footnote_continuation_rows": 5,
+  "clean_road_project_rows": 519,
+  "multi_subproject_cost_rows": 19,
+  "table_dash_artifact_rows": 11,
+  "yatirim_2026_toplam_nonnull_raw": 4,
+  "yatirim_2026_dis_kredi_nonnull_clean_single": 502,
+  "symbolic_iz_odenek_10k_tl_count": 133,
+  "symbolic_iz_odenek_pct_of_allocated": 26.49,
+  "spend_progress_gt_1_count": 0,
+  "spend_progress_max": 0.99988,
+  "projects_with_connected_highways": 392,
+  "projects_with_traffic_metrics": 351,
+  "missing_traffic_pct": 32.37,
+  "istanbul_road_projects_total": 11,
+  "istanbul_road_projects_with_traffic": 6,
+  "top_shared_max_daily_vehicles_groups": [
+    {
+      "max_daily_vehicles": 92532.0,
+      "projects_sharing_exact_max": 51,
+      "distinct_yeri_values": 22,
+      "dominant_highway_code": "D010",
+      "dominant_code_match_pct": 100.0,
+      "sample_provinces": "Zonguldak, Karabük, Zonguldak, 6 İl Samsun 6 İl, Ordu Ordu Ordu"
+    },
+    {
+      "max_daily_vehicles": 185300.0,
+      "projects_sharing_exact_max": 44,
+      "distinct_yeri_values": 28,
+      "dominant_highway_code": "D100",
+      "dominant_code_match_pct": 100.0,
+      "sample_provinces": "Çorum, Sinop, Erzurum, Trabzon, Amasya, Ağrı, Erzurum"
+    },
+    {
+      "max_daily_vehicles": 73079.0,
+      "projects_sharing_exact_max": 41,
+      "distinct_yeri_values": 22,
+      "dominant_highway_code": "D400",
+      "dominant_code_match_pct": 100.0,
+      "sample_provinces": "Şanlıurfa, Mersin, Şırnak, Adana"
+    },
+    {
+      "max_daily_vehicles": 109900.0,
+      "projects_sharing_exact_max": 33,
+      "distinct_yeri_values": 25,
+      "dominant_highway_code": "D300",
+      "dominant_code_match_pct": 100.0,
+      "sample_provinces": "15 İl Yozgat Sivas, Yozgat Gaziantep, Kahramanmaraş Kayseri Antalya, Burdur Adıyaman Batman, Diyarbakır, Siirt Konya Ankara Sivas, Tokat Kayseri Bitlis, 81 İl Yolu Aksaray, Ankara, Konya, Niğde Antalya Balıkesir, İzmir Aydın, Muğla Aydın, İzmir Ordu Bartın, Zonguldak 81 İl, Bitlis, 8 İl Ankara Adana, Mersin Karabük Adana, Konya, Niğde İzmir, Manisa"
+    },
+    {
+      "max_daily_vehicles": 81681.0,
+      "projects_sharing_exact_max": 25,
+      "distinct_yeri_values": 17,
+      "dominant_highway_code": "D200",
+      "dominant_code_match_pct": 100.0,
+      "sample_provinces": "Bilecik, Bursa, Bilecik çıkılamaz ve harcama yapılamaz., Çanakkale, Sivas, Tokat"
+    },
+    {
+      "max_daily_vehicles": 93828.0,
+      "projects_sharing_exact_max": 19,
+      "distinct_yeri_values": 13,
+      "dominant_highway_code": "D330",
+      "dominant_code_match_pct": 100.0,
+      "sample_provinces": "Konya, Isparta, 7 İl Bilecik, Eskişehir, Kütahya 7 İl, Antalya Antalya Antalya"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "span_start": "2022-01-01 00:00:00",
+  "span_end": "2024-12-31 23:00:00",
+  "total_expected_hours_per_corridor": 26304,
+  "total_grid_rows": 210432,
+  "raw_rows_filtered": 197746,
+  "invalid_timestamp_rows_dropped": 0,
+  "exact_duplicate_rows": 0,
+  "total_key_duplicate_rows": 0,
+  "conflicting_key_duplicates_aggregated_by_median": 0,
+  "observed_traffic_rows": 197746,
+  "missing_traffic_rows": 12686,
+  "overall_missing_pct": 6.029,
+  "nonpositive_speed_rows": 0,
+  "extreme_speed_gt_180_rows": 0,
+  "min_avg_max_order_violations": 0,
+  "nonpositive_vehicle_rows": 0,
+  "speed_regime_shares": {
+    "severe_congestion_lt_30_kmh_pct": 7.72,
+    "congested_30_to_50_kmh_pct": 30.12,
+    "moderate_50_to_80_kmh_pct": 46.78,
+    "free_flow_ge_80_kmh_pct": 15.37,
+    "exact_60_kmh_share_pct": 1.866
+  }
+}

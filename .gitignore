@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+comp450_outputs/
+data/*.csv
+data/*.parquet
+literature/pdfs/*.pdf
+report/*.docx
+report/*.pdf
+report/*_executed.ipynb
+
